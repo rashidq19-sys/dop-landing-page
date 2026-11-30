@@ -3,6 +3,7 @@
 // When adding posts, also add an entry to client/public/sitemap.xml.
 
 import type { ComponentType } from "react";
+import AmazonDspElectricVansEvTransition from "@/content/blog/amazon-dsp-electric-vans-ev-transition";
 import AmazonDspDriverRecruitment from "@/content/blog/amazon-dsp-driver-recruitment";
 import HowToBuildDriverRotaAmazonDsp from "@/content/blog/how-to-build-driver-rota-amazon-dsp";
 import AmazonDspDriverTrainingRequirements from "@/content/blog/amazon-dsp-driver-training-requirements";
@@ -47,6 +48,17 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "amazon-dsp-electric-vans-ev-transition",
+    title: "Amazon DSP electric vans: preparing your UK operation for the EV transition",
+    description:
+      "What UK Amazon DSP owners need to know about transitioning to electric delivery vans — charging, driver briefings, cold-weather range and how running costs change.",
+    excerpt:
+      "Amazon is pushing UK DSPs toward electric fleets. Here is the operational playbook for charging infrastructure, driver induction, cold-weather range planning and running cost differences.",
+    date: "2026-11-30",
+    readingMinutes: 4,
+    Body: AmazonDspElectricVansEvTransition,
+  },
   {
     slug: "amazon-dsp-driver-recruitment",
     title: "Amazon DSP driver recruitment: how to advertise, screen and onboard drivers in the UK",
