@@ -3,6 +3,7 @@
 // When adding posts, also add an entry to client/public/sitemap.xml.
 
 import type { ComponentType } from "react";
+import AmazonAiVanInspectionDspDailyWalkaround from "@/content/blog/amazon-ai-van-inspection-dsp-daily-walkaround";
 import AmazonDspElectricVansEvTransition from "@/content/blog/amazon-dsp-electric-vans-ev-transition";
 import AmazonDspDriverRecruitment from "@/content/blog/amazon-dsp-driver-recruitment";
 import HowToBuildDriverRotaAmazonDsp from "@/content/blog/how-to-build-driver-rota-amazon-dsp";
@@ -48,6 +49,18 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "amazon-ai-van-inspection-dsp-daily-walkaround",
+    title: "Amazon AI van inspection and your daily walkaround: what UK DSPs still need to do themselves",
+    metaTitle: "Amazon AI Van Inspection UK DSP: What Your Daily Walkaround Still Covers",
+    description:
+      "Amazon is rolling out AI van inspection in UK DSP operations. Here is why the DVSA daily walkaround obligation remains unchanged — and what records you still need to keep.",
+    excerpt:
+      "Amazon's AI van inspection captures exterior condition at station. It does not check tyres, lights or brakes, and it does not satisfy the DVSA daily walkaround requirement. Here is what UK DSPs still need to do themselves.",
+    date: "2026-12-07",
+    readingMinutes: 4,
+    Body: AmazonAiVanInspectionDspDailyWalkaround,
+  },
   {
     slug: "amazon-dsp-electric-vans-ev-transition",
     title: "Amazon DSP electric vans: preparing your UK operation for the EV transition",

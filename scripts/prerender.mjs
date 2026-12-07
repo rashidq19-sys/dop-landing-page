@@ -35,6 +35,7 @@ const ROUTES = [
   "/dsp-invoicing-payroll",
   "/dsp-compliance-tools",
   "/blog",
+  "/blog/amazon-ai-van-inspection-dsp-daily-walkaround",
   "/blog/amazon-dsp-electric-vans-ev-transition",
   "/blog/amazon-dsp-driver-recruitment",
   "/blog/how-to-build-driver-rota-amazon-dsp",
