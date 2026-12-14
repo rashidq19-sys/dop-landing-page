@@ -3,6 +3,7 @@
 // When adding posts, also add an entry to client/public/sitemap.xml.
 
 import type { ComponentType } from "react";
+import AmazonDspFleetMaintenance from "@/content/blog/amazon-dsp-fleet-maintenance";
 import AmazonAiVanInspectionDspDailyWalkaround from "@/content/blog/amazon-ai-van-inspection-dsp-daily-walkaround";
 import AmazonDspElectricVansEvTransition from "@/content/blog/amazon-dsp-electric-vans-ev-transition";
 import AmazonDspDriverRecruitment from "@/content/blog/amazon-dsp-driver-recruitment";
@@ -49,6 +50,18 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "amazon-dsp-fleet-maintenance",
+    title: "Fleet maintenance scheduling for Amazon DSP vans: keeping your vehicles roadworthy",
+    metaTitle: "Amazon DSP Fleet Maintenance: MOT, Servicing and Insurance for UK Operators",
+    description:
+      "How UK Amazon DSP owners can build a fleet maintenance schedule — service intervals, MOT tracking, insurance renewals and tyre checks — before a breakdown becomes a DCR event.",
+    excerpt:
+      "A van breakdown mid-route is a DCR event, not just an inconvenience. Here is how to build a fleet maintenance system that tracks service intervals, MOT expiry and insurance renewals without chasing spreadsheets.",
+    date: "2026-12-14",
+    readingMinutes: 5,
+    Body: AmazonDspFleetMaintenance,
+  },
   {
     slug: "amazon-ai-van-inspection-dsp-daily-walkaround",
     title: "Amazon AI van inspection and your daily walkaround: what UK DSPs still need to do themselves",
